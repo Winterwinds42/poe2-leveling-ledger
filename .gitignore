@@ -1,0 +1,4 @@
+publish.log
+*.tmp
+__pycache__/
+private-words.json
